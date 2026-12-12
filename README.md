@@ -2,7 +2,7 @@
 
 A collection of C programs, practice problems, and small projects created while learning the C programming language.
 
-This repository documents my progress in C programming, from basic syntax and operations to conditional statements, loops, arrays, and more advanced concepts.
+This repository documents my progress in C programming, from basic syntax and operations to conditional statements, loops, pattern printing, arrays, and more advanced concepts.
 
 ## About This Repository
 
@@ -55,23 +55,62 @@ C-programming-fundamentals/
 │   ├── README.md
 │   ├── floyd_triangle.c
 │   ├── reverse_triangle.c
-│   ├── triangle.c
+│   └── triangle.c
 │
+├── 05-Arrays/
+│   ├── README.md
+│   ├── evenodd_counter.c
+│   ├── frequency_calc.c
+│   ├── largest_smallest.c
+│   ├── linear_search.c
+│   ├── mergeArr.c
+│   └── rev_arr.c
+│
+├── 06-strings/
+│
+├── .gitignore
 └── README.md
 ```
 
 ## Topics Covered
 
+### 1. Basics
 - Basic syntax and program structure
 - Input and output using `printf()` and `scanf()`
 - Variables and data types
 - Arithmetic operations
-- Conditional statements
+- Basic mathematical calculations
+
+### 2. Conditional Statements
 - `if`, `if-else`, and `else-if`
 - `switch` statements
 - Logical and relational operators
+- Nested conditional statements
+- Decision-making problems
+
+### 3. Loops
+- `for`, `while`, and `do-while` loops
+- Nested loops
 - Loop control statements
-- Patterns using loops 
+- Number-based problems
+- Mathematical and logical problem-solving
+
+### 4. Pattern Printing
+- Nested `for` loops
+- Star patterns
+- Triangle patterns
+- Floyd's Triangle
+- Row and column-based logic
+
+### 5. Arrays
+- Array declaration and initialization
+- Array traversal and manipulation
+- Finding largest and smallest elements
+- Linear search
+- Frequency calculation
+- Counting even and odd elements
+- Merging arrays
+- Reversing arrays
 
 *This list will be updated as I learn and add new concepts.*
 
@@ -103,11 +142,13 @@ C-programming-fundamentals/
 5. Run the compiled program.
 
    **Windows:**
+
    ```bash
-   .\hello_world.exe
+   ./hello_world.exe
    ```
 
    **Linux:**
+
    ```bash
    ./hello_world
    ```
@@ -118,8 +159,10 @@ Replace `hello_world.c` with the filename of the program you want to execute.
 
 - [x] Basic programs and arithmetic operations
 - [x] Conditional statements and decision-making
-- [ ] Loops
-- [ ] Arrays and strings
+- [x] Loops and number-based problems
+- [x] Pattern printing using nested loops
+- [x] Arrays and array manipulation
+- [x] Strings
 - [ ] Functions
 - [ ] Pointers
 - [ ] Structures and file handling
@@ -129,13 +172,18 @@ The checklist reflects my learning progress and will be updated as the repositor
 
 ## Future Plans
 
-- Practise more problem-solving questions
-- Write clean, readable, and well-structured code
-- Explore more advanced C concepts
-- Build small projects using the concepts I learn
+- Practise more problem-solving questions.
+- Write clean, readable, and well-structured code.
+- Explore more advanced C concepts.
+- Strengthen problem-solving and logical thinking.
+- Build small projects using the concepts I learn.
+- Gradually move towards Data Structures and Algorithms (DSA).
 
 ## Author
 
 **Samrat Mukherjee**
 
 GitHub: [@SamratMukherjee2007](https://github.com/SamratMukherjee2007)
+```
+
+

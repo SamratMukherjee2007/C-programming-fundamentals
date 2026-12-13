@@ -1,38 +1,47 @@
 #include <stdio.h>
 
+//append elements of second array to the first array
 
-//calculate frequency of any number in a array
 
-
-int frequency(int arr[],int n,int target)
+void merge_arr(int arr1[100],int arr2[100],int n,int m)
 {
-    int freq=0,i;
-    for (i = 0; i < n; i++)
+    int i;
+    for (i = 0; i < m; i++)
     {
-        if (arr[i]==target)
-        {
-            freq++;
-        }
-        
+        arr1[n+i]=arr2[i];
     }
-    return freq;
+    
 }
 
 int main() {
-    int n,target,i;
-    printf("Enter number of elements of array : ");
-    scanf("%d",&n);
-    int arr[n];
-    printf("Enter elements of array : ");
-    for  (i = 0; i < n; i++)
-    {
-        scanf("%d",&arr[i]);
-    }
-    printf("Enter target element : ");
-    scanf("%d",&target);
-    int f = frequency(arr,n,target);
-    printf("%d occurs %d times in the array",target,f);
+    int arr1[100],arr2[100],n,m,i;
 
+    //taking size input
+
+    printf("enter size of two array (n,m) : ");
+    scanf("%d%d",&n,&m);
+
+    //taking array elements input
+
+    printf("enter elements of first array : ");
+    for ( i = 0; i < n; i++)
+    {
+        scanf("%d",&arr1[i]);
+    }
+    printf("Enter elements of second array : ");
+    for ( i = 0; i < m; i++)
+    {
+        scanf("%d",&arr2[i]);
+    }
+    
+    
+    merge_arr(arr1,arr2,n,m); //function call
+    
+    printf("Merged array is : ");
+    for (int i = 0; i < m+n; i++)
+    {
+        printf("%d\t",arr1[i]);
+    }
     
     return 0;
 }
